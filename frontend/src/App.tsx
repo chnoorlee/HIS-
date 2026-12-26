@@ -429,7 +429,7 @@ export default function App() {
       {PUBLIC_DEMO && <div className="public-demo-banner" role="status">
         <strong>公开演示 · 虚构数据 · 只读</strong>
         <span>未连接医院、ASR 或模型服务</span>
-        <a href="https://github.com/chnoorlee/HIS-" target="_blank" rel="noreferrer">Yongzhi Li (chnoorlee) · 源码</a>
+        <a href="https://github.com/chnoorlee/HIS-" target="_blank" rel="noreferrer">chnoorlee · 源码</a>
       </div>}
       <header className="topbar" ref={topbar}>
         <div className="brand">

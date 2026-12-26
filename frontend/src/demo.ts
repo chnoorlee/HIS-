@@ -91,7 +91,7 @@ export function demoResponse(path: string, options: RequestInit = {}): Response 
   const parts = pathname.split("/").filter(Boolean);
   if (pathname === "/auth/config") return response({ environment: "pages", mode: "local" });
   if (pathname === "/auth/me") return response(demoUser);
-  if (pathname === "/system/status") return response({ mode: "public_demo", environment: "GitHub Pages · 只读静态演示", synthetic: true, asr_provider: "未连接", llm_provider: "未连接", connector: "未连接 HIS / EMR", fact_extraction_ready: false, audio_capture: "已禁用", persistence: "无后端存储", author: "Yongzhi Li (chnoorlee)", repository: "https://github.com/chnoorlee/HIS-" });
+  if (pathname === "/system/status") return response({ mode: "public_demo", environment: "GitHub Pages · 只读静态演示", synthetic: true, asr_provider: "未连接", llm_provider: "未连接", connector: "未连接 HIS / EMR", fact_extraction_ready: false, audio_capture: "已禁用", persistence: "无后端存储", author: "chnoorlee", repository: "https://github.com/chnoorlee/HIS-" });
   if (pathname === "/encounters") {
     const search = (query.get("search") ?? "").toLowerCase();
     return response(encounters.filter(item => `${item.patient_name} ${item.bed} ${item.admission_id}`.toLowerCase().includes(search)));

@@ -6,7 +6,7 @@
 
 GitHub Pages 提供使用虚构数据的公开工作台，无需登录；录音、ASR、大模型及病历写入需要另行部署完整后端。每次推送到 `main` 后，测试通过即自动发布。详见 [Pages 部署说明](docs/github-pages.md)。
 
-**许可：源码可见，仅限非商业使用。** 二次开发需署名 **Yongzhi Li (chnoorlee)** 并引用[原仓库](https://github.com/chnoorlee/HIS-)；商业用途需另行书面授权。详见 [LICENSE](LICENSE) 与[许可证与署名](#许可证与署名)。
+**许可：源码可见，仅限非商业使用。** 二次开发需署名 **chnoorlee** 并引用[原仓库](https://github.com/chnoorlee/HIS-)；商业用途需另行书面授权。详见 [LICENSE](LICENSE) 与[许可证与署名](#许可证与署名)。
 
 项目聚焦住院办公室中的医生口述和医患对话，提供中文 Web 工作台、Windows 原生采音端、后端文书服务，以及可替换的 ASR、大模型和 EMR 连接器。医生可以沿着“录音 → 转写 → 临床事实 → 住院文书 → 审核 → EMR 草稿”的流程完成病历整理。
 
@@ -325,7 +325,7 @@ HIS-/
 
 ## 许可证与署名
 
-本项目采用 **HIS- Noncommercial Attribution License 1.0**，这是一份自定义的非商业署名许可证。版权署名为 **Copyright (c) 2026 Yongzhi Li (chnoorlee)**。完整英文条款见 [LICENSE](LICENSE)，需要保留的署名信息见 [NOTICE](NOTICE)；本节为中文摘要，以 LICENSE 为准。
+本项目采用 **HIS- Noncommercial Attribution License 1.0**，这是一份自定义的非商业署名许可证。版权署名为 **Copyright (c) 2026 chnoorlee**。完整英文条款见 [LICENSE](LICENSE)，需要保留的署名信息见 [NOTICE](NOTICE)；本节为中文摘要，以 LICENSE 为准。
 
 | 行为 | 许可要求 |
 | --- | --- |
@@ -342,7 +342,7 @@ HIS-/
 
 ```text
 本项目基于 HIS-（https://github.com/chnoorlee/HIS-）开发。
-原作者：Yongzhi Li (chnoorlee)。
+原作者：chnoorlee。
 许可证：HIS- Noncommercial Attribution License 1.0。
 ```
 
